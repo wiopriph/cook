@@ -1,0 +1,12 @@
+node_modules
+.nuxt
+.output
+.data
+.nitro
+.cache
+dist
+.wrangler
+.env
+.DS_Store
+photo-candidates
+.idea
